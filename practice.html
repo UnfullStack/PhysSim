@@ -8,14 +8,17 @@
     <body>
         <iframe src="navbar.html" class="navbar"></iframe>
         <h1>Practice Problems</h1>
-        <p>(A random problem will be displayed here with JS)</p>
+        <p id="problem">Loading...</p>
+        <p>(Your answer should be precise to at least the tenths place and angles should be in degrees.)</p>
         <br>
         <form>
             <label for="ans">Answer</label>
-            <input type="text"></input>
+            <input id="ans" name="ans" type="text"></input>
         </form>
         <br>
-        <button>Submit</button>
-        <p>(An explanation or set of steps will be displayed here with JS if possible. If not, formulas and tips will be listed)</p>
+        <button onclick="check()">Submit</button>
+        <p id="result">(Your result will appear here.)</p>
     </body>
+
+    <script src="prac.js"></script>
 </html>
