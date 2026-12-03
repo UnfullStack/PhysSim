@@ -7,4 +7,6 @@ let elements = document.getElementsByClassName("math");
 for (let i = 0; i < elements.length; i++) {
     let element = elements[i];
     katex.render(element.textContent,element);
+    // disable translating
+    element.setAttribute("translate","no");
 }
