@@ -7,8 +7,10 @@
         <!-- page icon -->
         <link rel="icon" type="image/x-icon" href="/favicon.ico?">
         <!-- load desmos api -->
+        <!-- it should go without saying, but i do not own and did not create desmos -->
         <script src="https://www.desmos.com/api/v1.12/calculator.js?apiKey=e177e7d48f3b4e018f8bb4b0ebc53dd1"></script>
         <!-- load KaTeX -->
+        <!-- public api, not mine -->
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
         <script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
     </head>
@@ -24,6 +26,8 @@
                 <p>Anything you leave blank will automatically be calculated. (If possible)<br>If something is not blank but you still want to calculate it, check the box next to it.</p>
                 <!-- form for entering variables -->
                 <!-- i didn't want to have to line break each one, but flex boxes are hard :( -->
+                <!-- here, all of the names line up with the variables in the JS -->
+                <!-- the only weird one is theta. in some cases it's capital, in some cases not. this is because desmos will not accept lowercase, but most people are familiar with and use lowercase. -->
                 <form id="vars">
                     <label class="math" for="v_o">v_o</label>
                     <input type="number" name="v_o"></input>
@@ -66,15 +70,18 @@
                     <input type="checkbox" for="y_o" id="c-y_o"></input>
                 </form>
                 <br>
+                <!-- buttons connect to functions -->
                 <button onClick="solveVars()">Solve</button>
                 <br>
                 <br>
                 <button onclick="clearVars()" id="btnClear"></button>
+                <!-- button for cancelling the clear, hidden by default -->
                 <button onClick="cancelClearVars()" id="btnCancelClear" hidden>Cancel</button>
             </div>
         </div>
     </body>
 
+    <!-- load calculation page script and math rendering script -->
     <script src="calc.js"></script>
     <script defer src="render.js"></script>
 </html>

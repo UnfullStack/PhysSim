@@ -7,13 +7,17 @@
         <!-- page icon -->
         <link rel="icon" type="image/x-icon" href="/favicon.ico?">
         <!-- load KaTeX -->
+        <!-- katex is an api. it is not mine -->
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
         <script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
     </head>
 
     <body>
+        <!-- iframe to hold the navbar -->
         <iframe src="navbar.html" class="navbar"></iframe>
+        <!-- put an img with the logo inside the title to make it display next to it -->
         <h1 class="title"><img src="assets/icon.png" width="50px">PhysSim</h1>
+        <!-- using figures to display GIFs with credits-->
         <figure>
             <img src="assets/throw.gif">
             <figcaption>GIF credit - <a href="https://stickmanphysics.com/stickman-physics-home/two-dimensional-motion/projectile-motion/">StickMan Physics</a></figcaption>
@@ -24,6 +28,7 @@
         <p>Projectile motion is a field/problem in physics that involves finding the forces acting upon and the results of a thrown/launched object. An example would be a toy falling off a table, or a player kicking a soccer ball. In the case of this website and most projectile motion problems, the conditions are often "ideal", meaning that things like friction and air resistance are not accounted for, in favor of velocity, acceleration, time, and position.</p>
         <h3>Website Capabilities</h3>
         <p>This website takes the following variables into account:</p>
+        <!-- anything with the math class will be rendered in latex by render.js -->
         <ul>
             <li class="math">v_o</li>
             <li class="math">v_x</li>
@@ -45,5 +50,6 @@
         <p>The <a href="calc.html">calculation page</a> also features a graph of position!</p>
     </body>
 
+    <!-- load rendering script -->
     <script defer src="render.js"></script>
 </html>

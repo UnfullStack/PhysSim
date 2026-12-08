@@ -8,8 +8,10 @@
     </head>
 
     <body>
+        <!-- navbar -->
         <iframe src="navbar.html" class="navbar"></iframe>
         <h1>Practice Problems</h1>
+        <!-- "loading..." is placeholder text in case the js is slow to load -->
         <p id="problem">Loading...</p>
         <p>(Your answer should be precise to at least the tenths place and angles should be in degrees. EX: 3.2 works, 3.214 works, 3 does not work)</p>
         <br>
@@ -18,9 +20,11 @@
             <input id="ans" name="ans" type="number"></input>
         </form>
         <br>
+        <!-- the button is outside of the form because buttons in forms automatically refresh the page when clicked -->
         <button onclick="check()">Submit</button>
         <p id="result">(Your result will appear here.)</p>
     </body>
 
+    <!-- load the script for the practice page -->
     <script src="prac.js"></script>
 </html>

@@ -26,7 +26,6 @@ function cround(num) {
 
 // sets up a new problem
 function problem() {
-
     // define things that can go in the word problem
     const NAMES = ["Eric","Stan","Kyle","Kenny","Randy","Shannon","Lianne","Sheila","Gerald","Herbert"];
     const NOUNS = ["ball","football","soccer ball","sports ball","kickball"];
